@@ -1,0 +1,11 @@
+Assassino;Altair;ELFO;2;2;1;1;4;21;12;fotos/foto-1795459846485.png
+Guerreiro;Aragorn;HUMANO;5;5;7;5;6;41;21;fotos/foto-1795459585516.png
+Guerreiro;Arthas;HUMANO;3;4;1;3;1;32;11;fotos/foto-1795459936807.png
+Guerreiro;Conan;DRACONATO;2;5;0;2;2;29;8;fotos/foto-1795460006839.png
+Assassino;Ezio;HUMANO;1;2;1;1;4;18;9;fotos/foto-1795460122975.png
+Mago;Gandalf;ELFO;5;1;5;2;2;21;31;
+Atirador;Legolas;ELFO;1;2;1;1;4;18;9;
+Mago;Merlin;HUMANO;1;1;4;1;2;13;14;
+Atirador;Robin;HUMANO;1;1;2;1;3;17;10;
+Paladino;Tyrion;ANAO;1;2;3;2;1;22;9;
+Paladino;Uther;ANAO;2;3;2;3;1;27;10;

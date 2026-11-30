@@ -1,58 +1,38 @@
-public class Inventario {
-    private Item[] itens;
-    private int capacidade;
+import java.util.ArrayList;
+import java.util.List;
 
-    public Inventario(int capacidade) {
-        if (capacidade < 0) {
-            throw new IllegalArgumentException("A capacidade não pode ser negativa.");
-        }
-        this.capacidade = capacidade;
-        this.itens = new Item[capacidade];
+// Itens carregados pelo personagem.
+// A capacidade NÃO fica aqui: ela depende da Força e é calculada em
+// Personagem.getCapacidadeInventario(). Quem adiciona itens é o Personagem.
+public class Inventario {
+
+    private List<Item> itens;
+
+    public Inventario() {
+        itens = new ArrayList<>();
     }
 
-    public boolean adicionarItem(Item item) {
-        if (item == null) {
-            return false;
-        }
-
-        for (int i = 0; i < itens.length; i++) {
-            if (itens[i] == null) {
-                itens[i] = item;
-                return true;
-            }
-        }
-        return false;
+    // Só o Personagem (mesmo pacote) chama, depois de conferir a capacidade
+    void adicionar(Item item) {
+        itens.add(item);
     }
 
     public boolean removerItem(Item item) {
-        if (item == null) {
-            return false;
-        }
-
-        for (int i = 0; i < itens.length; i++) {
-            if (itens[i] == item) {
-                itens[i] = null;
-                return true;
-            }
-        }
-        return false;
+        return itens.remove(item);
     }
 
-    public Item[] getItens() {
-        return itens.clone();
-    }
-
-    public int getCapacidade() {
-        return capacidade;
+    // Cópia da lista: quem chama não consegue alterar a lista interna
+    public List<Item> getItens() {
+        return new ArrayList<>(itens);
     }
 
     public int getQuantidadeItens() {
-        int quantidade = 0;
-        for (Item item : itens) {
-            if (item != null) {
-                quantidade++;
-            }
-        }
-        return quantidade;
+        return itens.size();
+    }
+
+    public int getValorTotal() {
+        return itens.stream()
+                .mapToInt(Item::getValor)
+                .sum();
     }
 }

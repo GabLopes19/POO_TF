@@ -1,0 +1,6 @@
+Arthas;Frostmourne;500;Espada rúnica amaldiçoada que drena a alma dos inimigos.
+Legolas;Arco Élfico;300;Leve e preciso, feito de madeira de Lórien.
+Legolas;Aljava;40;Comporta 20 flechas.
+Merlin;Cajado de Carvalho;120;Foco arcano entalhado à mão.
+Robin;Capuz Verde;25;Ajuda a se esconder na floresta.
+Uther;Martelo da Luz;350;Brilha na presença de mortos-vivos.

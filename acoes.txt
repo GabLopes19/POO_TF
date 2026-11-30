@@ -1,0 +1,22 @@
+Altair;Punhalada;1d6 + DES;0;Acao rápido com adaga.
+Altair;Golpe nas Sombras;2d6 + DES;3;Dano extra contra alvos desprevenidos.
+Aragorn;Golpe Pesado;1d10 + FOR;0;Acao corpo a corpo com toda a força.
+Aragorn;Fúria;+2 de dano;2;Por uma cena, os acoes causam dano extra.
+Arthas;Golpe Pesado;1d10 + FOR;0;Acao corpo a corpo com toda a força.
+Arthas;Fúria;+2 de dano;2;Por uma cena, os acoes causam dano extra.
+Conan;Golpe Pesado;1d10 + FOR;0;Acao corpo a corpo com toda a força.
+Conan;Fúria;+2 de dano;2;Por uma cena, os acoes causam dano extra.
+Ezio;Punhalada;1d6 + DES;0;Acao rápido com adaga.
+Ezio;Golpe nas Sombras;2d6 + DES;3;Dano extra contra alvos desprevenidos.
+Gandalf;Bola de Fogo;3d6;3;Explosão de chamas que atinge uma área pequena.
+Gandalf;Escudo Arcano;—;2;Barreira mágica que absorve parte do próximo golpe.
+Legolas;Disparo Certeiro;1d8 + DES;0;Tiro à distância com arco ou besta.
+Legolas;Chuva de Flechas;2d8;4;Atinge vários alvos próximos entre si.
+Merlin;Bola de Fogo;3d6;3;Explosão de chamas que atinge uma área pequena.
+Merlin;Escudo Arcano;—;2;Barreira mágica que absorve parte do próximo golpe.
+Robin;Disparo Certeiro;1d8 + DES;0;Tiro à distância com arco ou besta.
+Robin;Chuva de Flechas;2d8;4;Atinge vários alvos próximos entre si.
+Tyrion;Golpe Sagrado;1d8 + FOR;1;Golpe abençoado, mais eficaz contra criaturas sombrias.
+Tyrion;Cura Divina;Cura 2d6;3;Restaura vida de um aliado ao toque.
+Uther;Golpe Sagrado;1d8 + FOR;1;Golpe abençoado, mais eficaz contra criaturas sombrias.
+Uther;Cura Divina;Cura 2d6;3;Restaura vida de um aliado ao toque.
